@@ -1,6 +1,6 @@
 ---
 title: Pierry
 url: /pierry/
-latitude: 49.02
-longitude: 3.939
+latitude: 49.026
+longitude: 3.95
 ---
